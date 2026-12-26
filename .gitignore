@@ -1,0 +1,14 @@
+# ---------------------------------------------------------------------------
+# Bachelorarbeit / lokale Arbeitsunterlagen (nicht auf GitHub hochladen)
+# ---------------------------------------------------------------------------
+.opencode/
+.claude/
+.agents/
+.thesis/
+thesis/
+docs/
+evidence/
+tests/
+PROGRESS.md
+AGENTS.md
+expose_bachelorarbeit.md
